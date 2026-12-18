@@ -2,26 +2,25 @@
 
 ## Project Overview
 
-This project uses supervised machine learning to predict whether a passenger survived the Titanic disaster based on passenger information such as age, sex, passenger class, and fare.
+This project applies supervised machine learning to predict passenger survival on the Titanic using features such as age, sex, passenger class, and fare.
 
-The goal is to explore the dataset, prepare the data, train classification models, and evaluate their performance.
+The project covers the complete machine learning workflow, from exploratory data analysis and preprocessing to model training, evaluation, and prediction.
 
 ## Project Objectives
 
 - Explore and understand the Titanic dataset.
-- Identify missing values and analyze feature distributions.
-- Perform data cleaning and preprocessing.
-- Engineer useful features for prediction.
-- Train and compare machine learning classification models.
-- Evaluate models using accuracy, precision, recall, F1-score, and a confusion matrix.
+- Analyze missing values and feature distributions.
+- Clean and preprocess the data.
+- Perform feature engineering to improve model performance.
+- Train and compare classification models.
+- Evaluate model performance using multiple metrics.
 - Generate survival predictions for the test dataset.
 
 ## Dataset
 
-The dataset comes from the [Kaggle Titanic Competition](https://www.kaggle.com/competitions/titanic/data).
+The dataset is from the [Kaggle Titanic Competition](https://www.kaggle.com/competitions/titanic/data).
 
-
-The target variable is:
+The target variable is `Survived`:
 
 - `0`: Did not survive.
 - `1`: Survived.
@@ -29,10 +28,8 @@ The target variable is:
 ## Technologies and Libraries
 
 - Python
-- pandas
-- NumPy
-- Matplotlib
-- Seaborn
+- pandas and NumPy
+- Matplotlib and Seaborn
 - scikit-learn
 - Jupyter Notebook
 - Git and GitHub
@@ -46,7 +43,30 @@ The target variable is:
 5. Model training
 6. Model evaluation and comparison
 7. Final predictions
-8. Conclusions and documentation
+8. Results analysis and conclusions
+
+## Models and Evaluation
+
+The project uses classification models to predict passenger survival.
+
+Model performance is evaluated using:
+
+- Accuracy
+- Precision
+- Recall
+- F1-score
+- Confusion Matrix
+
+## Results
+
+The Random Forest model achieved the following results on the evaluation set:
+
+| Metric | Result |
+|---|---:|
+| Accuracy | 81.01% |
+| F1-score | 74.24% |
+
+These results provide a baseline for evaluating the model's ability to predict passenger survival.
 
 ## Project Structure
 
@@ -63,16 +83,14 @@ Titanic-Survival-Prediction/
 └── requirements.txt
 ```
 
-## Results
+## Key Learning Outcomes
 
-Model performance, evaluation metrics, and key findings will be added after the experiments are completed.
-
-
-
-## Learning Outcomes
-
-This project provides practical experience with supervised learning, data analysis, data preprocessing, feature engineering, model evaluation, and version control.
+- Applying supervised machine learning to a real-world dataset.
+- Performing exploratory data analysis and data preprocessing.
+- Engineering features for classification tasks.
+- Training and evaluating machine learning models.
+- Interpreting classification metrics and model performance.
 
 ## Author
 
-Zainab Taleb
+**Zainab Taleb**
